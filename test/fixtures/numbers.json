@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "name": "fixture"
+ },
+ "metrics": [
+  {
+   "id": "india-population",
+   "region": "india",
+   "category": "macro",
+   "label": "India Population",
+   "value": "1.476B",
+   "unit": "world's most populous · 17.8% of humanity",
+   "trend": "+0.78%",
+   "dir": "up",
+   "source": "UN WPP / Worldometer",
+   "sourceUrl": "https://www.worldometers.info/world-population/india-population/",
+   "asOf": "2026",
+   "recheckBy": "quarterly",
+   "verified": "2026-06-24 (web search)",
+   "live": true,
+   "search": "population people demographics most populous"
+  },
+  {
+   "id": "upi-monthly-txn",
+   "region": "india",
+   "category": "fintech",
+   "label": "UPI Transactions (Monthly)",
+   "value": "24.07B",
+   "unit": "September 2026 · 1.8% below August's record",
+   "trend": "+23%",
+   "dir": "up",
+   "source": "NPCI",
+   "sourceUrl": "https://www.npci.org.in/what-we-do/upi/product-statistics",
+   "asOf": "September 2026",
+   "recheckBy": "monthly",
+   "verified": "2026-10-26 (MAC-102: same figures as the /numbers/ page, sources quoted there)",
+   "search": "upi transactions npci payments"
+  },
+  {
+   "id": "upi-monthly-value",
+   "region": "india",
+   "category": "fintech",
+   "label": "UPI Value (Monthly)",
+   "value": "₹29.37T",
+   "unit": "₹29.37 lakh crore · September 2026",
+   "trend": "-1.5% MoM",
+   "dir": "down",
+   "source": "NPCI",
+   "sourceUrl": "https://www.npci.org.in/what-we-do/upi/product-statistics",
+   "asOf": "September 2026",
+   "recheckBy": "monthly",
+   "verified": "2026-10-26 (MAC-102: same figures as the /numbers/ page, sources quoted there)",
+   "live": true,
+   "liveType": "upi",
+   "search": "upi value rupees lakh crore payments"
+  },
+  {
+   "id": "world-population",
+   "region": "world",
+   "category": "world-macro",
+   "label": "World Population",
+   "value": "~8.1B",
+   "unit": "humans · live",
+   "trend": "+0.85%",
+   "dir": "up",
+   "source": "UN WPP",
+   "sourceUrl": "https://population.un.org/wpp/",
+   "asOf": "2026",
+   "recheckBy": "yearly",
+   "live": true,
+   "search": "world population earth humans global"
+  },
+  {
+   "id": "world-gdp-nominal",
+   "region": "world",
+   "category": "world-macro",
+   "label": "World GDP (Nominal)",
+   "value": "~$117T",
+   "unit": "2025 · all economies combined",
+   "trend": "+5.5%",
+   "dir": "up",
+   "source": "IMF WEO",
+   "sourceUrl": "https://www.imf.org/external/datamapper/index.php",
+   "asOf": "2025",
+   "recheckBy": "yearly",
+   "search": "world gdp nominal global economy"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "section": "all",
+ "built": "2026-10-29",
+ "items": [
+  {
+   "t": "Razorpay Pricing India: Fees & Charges",
+   "u": "/tools/payments/razorpay/",
+   "p": "razorpay pricing india 2026",
+   "y": "t"
+  },
+  {
+   "t": "RazorpayX Payroll price and review for India (Oct 2026)",
+   "u": "/tools/product-management/razorpayx-payroll/",
+   "p": "razorpayx payroll price",
+   "y": "t"
+  },
+  {
+   "t": "UPI Micro-deposits",
+   "u": "/insights/consumer/upi-micro-transactions-gaming/",
+   "p": "upi micro transactions gaming fees",
+   "y": "i"
+  },
+  {
+   "t": "Alternative Credit Underwriting via UPI",
+   "u": "/insights/fintech/alternative-credit-scoring-upi/",
+   "p": "alternative credit scoring using upi data",
+   "y": "i"
+  },
+  {
+   "t": "Bank of India sees ₹100 crore a quarter from UPI MDR: what to do now",
+   "u": "/insights/fintech/bank-of-india-upi-mdr-gain-what-it-means-for-merchants/",
+   "p": "upi mdr merchant fee above 2000 what to do",
+   "y": "i"
+  },
+  {
+   "t": "NPCI UPI Limit Enhancements & Fraud",
+   "u": "/insights/fintech/npci-upi-limit-enhancements-fraud-mitigation/",
+   "p": "npci upi limit changes fraud mitigation",
+   "y": "i"
+  },
+  {
+   "t": "The Habit Loop in Product Design",
+   "u": "/insights/consumer/habit-loop-product-design/",
+   "p": "habit loop product design",
+   "y": "i"
+  },
+  {
+   "t": "Cursor AI for Product Specs, PRDs & Ro",
+   "u": "/insights/ai-ml/cursor-ai-for-product-specs/",
+   "p": "cursor ai for product specs and prds",
+   "y": "i"
+  },
+  {
+   "t": "Cursor pricing and plans (checked Oct 2026)",
+   "u": "/tools/ai-llm/cursor/",
+   "p": "cursor price in india",
+   "y": "t"
+  }
+ ]
+}

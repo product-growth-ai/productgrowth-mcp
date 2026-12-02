@@ -1,0 +1,48 @@
+{
+ "section": "tools",
+ "built": "2026-10-29",
+ "items": [
+  {
+   "t": "Cursor pricing and plans (checked Oct 2026)",
+   "u": "/tools/ai-llm/cursor/",
+   "p": "cursor price in india",
+   "y": "t"
+  },
+  {
+   "t": "RazorpayX Business Banking & Payouts",
+   "u": "/tools/banking-api/razorpay-x/",
+   "p": "razorpay x",
+   "y": "t"
+  },
+  {
+   "t": "Cursor vs GitHub Copilot vs Windsurf",
+   "u": "/tools/compare/cursor-vs-copilot-vs-windsurf/",
+   "p": "cursor vs copilot vs windsurf for indian startups",
+   "y": "c"
+  },
+  {
+   "t": "Juspay vs. Razorpay vs. Cashfree",
+   "u": "/tools/compare/juspay-vs-razorpay-vs-cashfree/",
+   "p": "juspay vs razorpay",
+   "y": "c"
+  },
+  {
+   "t": "Razorpay vs Cashfree",
+   "u": "/tools/compare/razorpay-vs-cashfree/",
+   "p": "cashfree vs razorpay",
+   "y": "c"
+  },
+  {
+   "t": "Razorpay Pricing India: Fees & Charges",
+   "u": "/tools/payments/razorpay/",
+   "p": "razorpay pricing india 2026",
+   "y": "t"
+  },
+  {
+   "t": "RazorpayX Payroll price and review for India (Oct 2026)",
+   "u": "/tools/product-management/razorpayx-payroll/",
+   "p": "razorpayx payroll price",
+   "y": "t"
+  }
+ ]
+}

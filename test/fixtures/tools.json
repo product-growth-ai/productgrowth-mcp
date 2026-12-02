@@ -1,0 +1,445 @@
+[
+  {
+    "name": "Cursor",
+    "slug": "cursor",
+    "category": "ai-llm",
+    "subcategory": "ai-for-product",
+    "tagline": "AI-first code editor built on VS Code.",
+    "pricing_model": "freemium",
+    "pricing_display": "Free tier; Plus $8 per user per month",
+    "pricing_inr": "Free / Pro ₹1,675/mo",
+    "logo_color": "#2563ff",
+    "logo_bg": "#dbeafe",
+    "logo_letter": "Cu",
+    "tags": [
+      "ai",
+      "coding",
+      "ide",
+      "copilot",
+      "developer-tools",
+      "product-management"
+    ],
+    "short_desc": "Cursor is the AI code editor transforming how developers and technical PMs write code — codebase-aware, multi-file edits, and natural language coding.",
+    "indian_usage": "very-high",
+    "best_for": [
+      "Developers",
+      "technical PMs",
+      "full-stack builders",
+      "prototype builders"
+    ],
+    "alternatives": [
+      "github-copilot",
+      "replit",
+      "v0"
+    ],
+    "url": "/tools/ai-llm/cursor/",
+    "external_url": "https://www.cursor.com",
+    "featured": true,
+    "new": false,
+    "updated_at": "2026-02",
+    "sourced": {
+      "name": "Cursor",
+      "vendor_url": "https://www.cursor.com",
+      "what_it_does": {
+        "quote": "AI-first code editor and IDE designed for paired programming with deep model context, multi-file code editing, and autonomous agents.",
+        "source_url": "https://www.cursor.com",
+        "checked_at": "2026-10-24",
+        "summary": true
+      },
+      "plans": [
+        {
+          "name": "Free",
+          "price": "$0",
+          "unit": "per month",
+          "source_url": "https://cursor.com/pricing",
+          "checked_at": "2026-10-29",
+          "note": "Limited AI usage"
+        },
+        {
+          "name": "Plus",
+          "price": "$8",
+          "unit": "per month",
+          "source_url": "https://cursor.com/pricing",
+          "checked_at": "2026-10-29",
+          "note": "Basic usage in a shared pool About ₹762 at ₹95.3 per $ (our conversion, 2026-10-29)."
+        },
+        {
+          "name": "Premium",
+          "price": "$30",
+          "unit": "per month",
+          "source_url": "https://cursor.com/pricing",
+          "checked_at": "2026-10-29",
+          "note": "4x Plus About ₹2,859 at ₹95.3 per $ (our conversion, 2026-10-29)."
+        },
+        {
+          "name": "Super",
+          "price": "$100",
+          "unit": "per month",
+          "source_url": "https://cursor.com/pricing",
+          "checked_at": "2026-10-29",
+          "note": "15x Plus About ₹9,530 at ₹95.3 per $ (our conversion, 2026-10-29)."
+        },
+        {
+          "name": "Ultra",
+          "price": "$200",
+          "unit": "per month",
+          "source_url": "https://cursor.com/pricing",
+          "checked_at": "2026-10-29",
+          "note": "50x Plus About ₹19,060 at ₹95.3 per $ (our conversion, 2026-10-29)."
+        },
+        {
+          "name": "Teams",
+          "price": "$30",
+          "unit": "per user per month (the page shows “$30+”)",
+          "source_url": "https://cursor.com/pricing",
+          "checked_at": "2026-10-29",
+          "note": "4–50x Plus About ₹2,859 at ₹95.3 per $ (our conversion, 2026-10-29)."
+        },
+        {
+          "name": "Enterprise",
+          "price": null,
+          "unit": "custom price",
+          "source_url": "https://cursor.com/pricing",
+          "checked_at": "2026-10-29",
+          "note": "Pooled usage"
+        }
+      ],
+      "free_tier": {
+        "quote": "Get started with: Limited AI usage. Limited agent requests. Limited Chat requests. Post, reply, and follow.",
+        "source_url": "https://www.cursor.com/pricing",
+        "checked_at": "2026-10-24"
+      },
+      "india_notes": [],
+      "checked_at": "2026-10-29",
+      "by": "AG-17 (scratch/ag-17/tools.jsonl)"
+    },
+    "price_checked": {
+      "source_url": "https://cursor.com/pricing",
+      "checked_at": "2026-10-29"
+    }
+  },
+  {
+    "name": "AB Tasty (now merged with VWO under Wingify)",
+    "slug": "ab-tasty",
+    "category": "experimentation",
+    "subcategory": "general",
+    "tagline": "European personalisation and A/B testing platform.",
+    "pricing_model": "freemium",
+    "pricing_display": "Free tier available",
+    "pricing_inr": "Free tier available",
+    "logo_color": "#1f2937",
+    "logo_bg": "#f3f4f6",
+    "logo_letter": "A",
+    "tags": [
+      "experimentation"
+    ],
+    "short_desc": "AB Tasty complete review for Indian growth and CRO teams — Paris-born personalisation and A/B testing platform, the January 2026 merger with VWO/Wingify under Everstone Capital",
+    "indian_usage": "medium",
+    "best_for": [
+      "startups"
+    ],
+    "alternatives": [],
+    "url": "/tools/experimentation/ab-tasty/",
+    "external_url": "https://google.com",
+    "featured": false,
+    "new": true,
+    "updated_at": "2026-06"
+  },
+  {
+    "name": "Gemini",
+    "slug": "gemini",
+    "category": "ai-llm",
+    "subcategory": "general",
+    "tagline": "Google's AI — deeply embedded in Docs, Sheets, Gmail.",
+    "pricing_model": "freemium",
+    "pricing_display": "Free tier available",
+    "pricing_inr": "Free tier available",
+    "logo_color": "#1f2937",
+    "logo_bg": "#f3f4f6",
+    "logo_letter": "G",
+    "tags": [
+      "ai-llm"
+    ],
+    "short_desc": "Gemini AI complete guide for Indian product managers. Google Workspace integration, Gemini in Docs and Sheets — pricing, Gemini vs ChatGPT comparison",
+    "indian_usage": "medium",
+    "best_for": [
+      "startups"
+    ],
+    "alternatives": [],
+    "url": "/tools/ai-llm/gemini/",
+    "external_url": "https://google.com",
+    "featured": false,
+    "new": true,
+    "updated_at": "2026-06",
+    "price_checked": {
+      "source_url": "https://gemini.google/in/subscriptions/",
+      "checked_at": "2026-10-29"
+    }
+  },
+  {
+    "name": "Adobe Firefly",
+    "slug": "adobe-firefly",
+    "category": "design",
+    "subcategory": "general",
+    "tagline": "Plans and prices from the vendor's page, checked 2026-10-24.",
+    "pricing_model": "freemium",
+    "pricing_display": "Free tier; Firefly Standard US$9.99 per month",
+    "pricing_inr": "Free tier; Firefly Standard US$9.99 per month",
+    "logo_color": "#1f2937",
+    "logo_bg": "#f3f4f6",
+    "logo_letter": "A",
+    "tags": [
+      "design"
+    ],
+    "short_desc": "Adobe Firefly plans, prices and free tier from the vendor's own pages, checked 2026-10-24.",
+    "indian_usage": "medium",
+    "best_for": [
+      "startups"
+    ],
+    "alternatives": [],
+    "url": "/tools/design/adobe-firefly/",
+    "external_url": "https://firefly.adobe.com",
+    "featured": false,
+    "new": true,
+    "updated_at": "2026-10",
+    "sourced": {
+      "name": "Adobe Firefly",
+      "vendor_url": "https://firefly.adobe.com",
+      "what_it_does": {
+        "quote": "Firefly gives you the speed, control, and creative freedom to go from idea to high-quality content. Generate images, video, audio and more with 30+ AI models, all in one place.",
+        "source_url": "https://firefly.adobe.com",
+        "checked_at": "2026-10-24"
+      },
+      "plans": [
+        {
+          "name": "Firefly Standard",
+          "price": "US$9.99",
+          "unit": "per month",
+          "note": "2,000 generative credits a month",
+          "source_url": "https://www.adobe.com/products/firefly/plans.html",
+          "checked_at": "2026-10-24"
+        },
+        {
+          "name": "Firefly Pro",
+          "price": "US$19.99",
+          "unit": "per month",
+          "note": "4,000 generative credits a month",
+          "source_url": "https://www.adobe.com/products/firefly/plans.html",
+          "checked_at": "2026-10-24"
+        },
+        {
+          "name": "Firefly Pro Plus",
+          "price": "US$49.99",
+          "unit": "per month",
+          "note": "10,000 generative credits a month",
+          "source_url": "https://www.adobe.com/products/firefly/plans.html",
+          "checked_at": "2026-10-24"
+        },
+        {
+          "name": "Firefly Premium",
+          "price": "US$199.99",
+          "unit": "per month",
+          "note": "50,000 generative credits a month",
+          "source_url": "https://www.adobe.com/products/firefly/plans.html",
+          "checked_at": "2026-10-24"
+        },
+        {
+          "name": "Firefly Pro for teams",
+          "price": "US$19.99",
+          "unit": "per licence per month, annual plan billed monthly",
+          "note": "4,000 generative credits a month",
+          "source_url": "https://www.adobe.com/products/firefly/plans.html",
+          "checked_at": "2026-10-24"
+        }
+      ],
+      "free_tier": {
+        "quote": "You don't need a plan to get free daily generations across image, video, and audio, with access to popular models like Nano Banana and Luma Ray3.14. Limits refresh every day, so you can keep exploring, experimenting, and creating.",
+        "source_url": "https://www.adobe.com/products/firefly/plans.html",
+        "checked_at": "2026-10-24"
+      },
+      "india_notes": [
+        {
+          "text": "Adobe India lists Firefly Standard at ₹797.68/mo, Pro ₹1,596.54/mo, Pro Plus ₹3,990.76/mo and Premium ₹15,965.40/mo, all including GST. Team plans start at ₹1,862.00/mo per licence, excluding GST.",
+          "source_url": "https://www.adobe.com/in/products/firefly/plans.html",
+          "checked_at": "2026-10-24"
+        }
+      ],
+      "checked_at": "2026-10-24"
+    }
+  },
+  {
+    "name": "Firebase",
+    "slug": "firebase",
+    "category": "developer",
+    "subcategory": "general",
+    "tagline": "Google's AI app platform — Studio agentic IDE, Genkit framework, Data Connect Postgres.",
+    "pricing_model": "freemium",
+    "pricing_display": "Free tier available",
+    "pricing_inr": "Free tier available",
+    "logo_color": "#1f2937",
+    "logo_bg": "#f3f4f6",
+    "logo_letter": "F",
+    "tags": [
+      "developer"
+    ],
+    "short_desc": "Firebase 2026 honest review for Indian mobile + AI app teams. Firebase Studio agentic IDE, Genkit AI framework, Data Connect Postgres, Live API for Gemini, Spark/Blaze pricing",
+    "indian_usage": "medium",
+    "best_for": [
+      "startups"
+    ],
+    "alternatives": [],
+    "url": "/tools/developer/firebase/",
+    "external_url": "https://google.com",
+    "featured": false,
+    "new": true,
+    "updated_at": "2026-06"
+  },
+  {
+    "name": "Firebase Analytics",
+    "slug": "firebase-analytics",
+    "category": "analytics",
+    "subcategory": "mobile-analytics",
+    "tagline": "Google's free mobile analytics — the most-used in India.",
+    "pricing_model": "free",
+    "pricing_display": "Free",
+    "pricing_inr": "₹0",
+    "logo_color": "#ffca28",
+    "logo_bg": "#fef9c3",
+    "logo_letter": "FB",
+    "tags": [
+      "analytics",
+      "mobile",
+      "free",
+      "google",
+      "firebase",
+      "ios",
+      "android"
+    ],
+    "short_desc": "Firebase Analytics is the most-used mobile analytics tool in India — completely free, deep Android/iOS integration, and immediate BigQuery export for power users.",
+    "indian_usage": "very-high",
+    "best_for": [
+      "Mobile apps",
+      "early stage",
+      "all stages",
+      "Firebase stack users"
+    ],
+    "alternatives": [
+      "mixpanel",
+      "amplitude",
+      "flurry"
+    ],
+    "url": "/tools/analytics/firebase-analytics/",
+    "external_url": "https://firebase.google.com/docs/analytics",
+    "featured": true,
+    "new": false,
+    "updated_at": "2026-02",
+    "sourced": {
+      "name": "Google Analytics for Firebase",
+      "vendor_url": "https://firebase.google.com/docs/analytics",
+      "what_it_does": {
+        "quote": "App measurement solution that integrates with Google Analytics to deliver free, unlimited event reporting and user engagement metrics for mobile apps.",
+        "source_url": "https://firebase.google.com/docs/analytics",
+        "checked_at": "2026-10-24",
+        "summary": true
+      },
+      "plans": [
+        {
+          "name": "Spark plan (No-cost)",
+          "price": "$0",
+          "unit": "no-cost",
+          "source_url": "https://firebase.google.com/pricing",
+          "checked_at": "2026-10-25"
+        },
+        {
+          "name": "Blaze plan (Pay as you go)",
+          "price": "$0",
+          "unit": "for Analytics; other Firebase products are pay as you go",
+          "source_url": "https://firebase.google.com/pricing",
+          "checked_at": "2026-10-25"
+        }
+      ],
+      "free_tier": {
+        "quote": "Analytics is available at no cost on both the Spark and Blaze plans, offering unlimited event reporting without quota caps.",
+        "source_url": "https://firebase.google.com/pricing",
+        "checked_at": "2026-10-24"
+      },
+      "india_notes": [],
+      "checked_at": "2026-10-25",
+      "by": "AG-17 (scratch/ag-17/tools.jsonl)"
+    }
+  },
+  {
+    "category": "crm-sales",
+    "pricing_model": "freemium",
+    "external_url": "https://zoho.com/crm",
+    "updated_at": "2026-02",
+    "name": "Zoho CRM",
+    "slug": "zoho-crm",
+    "url": "/tools/crm-sales/zoho-crm/",
+    "pricing_display": "Free / from ₹800/user/mo",
+    "pricing_inr": "Free / from ₹800/user/mo (INR billing)",
+    "price_checked": {
+      "source_url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+      "checked_at": "2026-11-24",
+      "currency": "INR",
+      "plans": [
+        {
+          "name": "Free Edition",
+          "price": "₹0",
+          "unit": "free forever for 3 users"
+        },
+        {
+          "name": "Standard",
+          "price": "₹800",
+          "unit": "a user a month, billed annually"
+        }
+      ],
+      "tax": "Local taxes (VAT, GST, etc.) will be charged in addition to the prices mentioned.",
+      "free_plan": "Free forever for 3 users.",
+      "by": "PRICE-ALL-1"
+    }
+  },
+  {
+    "category": "crm-sales",
+    "pricing_model": "freemium",
+    "external_url": "https://www.pipedrive.com",
+    "updated_at": "2026-02",
+    "name": "Pipedrive",
+    "slug": "pipedrive",
+    "url": "/tools/crm-sales/pipedrive/",
+    "pricing_display": "from $14/seat/mo",
+    "pricing_inr": "",
+    "price_checked": {
+      "source_url": "https://www.pipedrive.com/en/pricing",
+      "checked_at": "2026-09-01",
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Lite",
+          "price": "US$168",
+          "unit": "a seat a year"
+        }
+      ],
+      "tax": null,
+      "free_plan": null,
+      "by": "PRICE-ALL-1"
+    }
+  },
+  {
+    "category": "crm-sales",
+    "pricing_model": "freemium",
+    "external_url": "https://www.userinterviews.com",
+    "updated_at": "2026-02",
+    "name": "User Interviews",
+    "slug": "user-interviews",
+    "url": "/tools/user-research/user-interviews/",
+    "pricing_display": "from $45 per session",
+    "pricing_inr": "",
+    "price_checked": {
+      "source_url": "https://www.userinterviews.com/pricing",
+      "could_not_read": "The pricing page showed a bot check and no prices.",
+      "tried_at": "2026-11-24",
+      "by": "PRICE-ALL-1"
+    }
+  }
+]

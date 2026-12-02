@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "in.productgrowth/productgrowth",
+  "title": "productgrowth.in",
+  "description": "India business numbers with sources, SaaS/AI tool prices in ₹, today's India tech brief. No key.",
+  "version": "0.3.0",
+  "websiteUrl": "https://productgrowth.in/for-ai/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://productgrowth.in/mcp",
+      "headers": [
+        { "name": "Authorization", "description": "Optional. Bearer kriya_… (free Kriyā key, 30 answers an hour) or Bearer pgai_… (free data key: find_tools, compare_tools, price_changes). Without it: the read tools and 5 free answers a day.", "isRequired": false, "isSecret": true },
+        { "name": "X-Api-Key", "description": "Optional second key when Authorization carries the other kind", "isRequired": false, "isSecret": true }
+      ]
+    }
+  ]
+}

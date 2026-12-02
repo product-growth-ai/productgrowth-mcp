@@ -1,0 +1,53 @@
+{
+  "name": "productgrowth-mcp",
+  "version": "0.3.0",
+  "description": "Read-only MCP server for productgrowth.in: today's India tech brief, site search, sourced tool prices in rupees and India numbers. No login, no keys.",
+  "mcpName": "in.productgrowth/productgrowth",
+  "license": "MIT",
+  "author": "productgrowth.in (https://productgrowth.in)",
+  "homepage": "https://productgrowth.in/for-ai/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/product-growth-ai/productgrowth-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/product-growth-ai/productgrowth-mcp/issues"
+  },
+  "main": "src/server.js",
+  "bin": {
+    "productgrowth-mcp": "bin/productgrowth-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node bin/productgrowth-mcp.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  },
+  "keywords": [
+    "claude",
+    "cursor",
+    "india",
+    "india-statistics",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "news",
+    "product-management",
+    "saas-pricing",
+    "startups",
+    "upi"
+  ]
+}

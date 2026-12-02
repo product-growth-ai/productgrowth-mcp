@@ -1,0 +1,40 @@
+{
+ "date": "2026-10-29",
+ "subject": "South Korea fines Google and Apple · Cognite reports $1 billion in verified AI value",
+ "stories": [
+  {
+   "title": "South Korea fines Google and Apple, orders external payment links allowed",
+   "summary": "South Korea on Wednesday (October 28, 2026) fined Google and Apple a combined 63.7 billion won ($47.6 million) for abusing app store dominance. Google must pay 42.9 billion won ($32 million) and Apple 20.8 billion won ($15.5 million). The regulator also ordered both to let local developers use external payment links in apps and to improve app review procedures. It said they charged a 26% commission on third-party payments.",
+   "why_builders": "If you sell digital goods or subscriptions in Korea, design an external checkout flow now and compare its economics against store billing. Indian regulators watching app store fees may take cues from this order, so keep your own payment stack flexible across platforms.",
+   "source_name": "The Hindu Tech",
+   "source_url": "https://www.thehindu.com/sci-tech/technology/south-korea-fines-google-and-apple-for-forcing-own-payment-systems-and-delaying-reviews/article71635392.ece",
+   "industry": "consumer",
+   "slug": "south-korea-fines-google-and-apple-orders-external-payment-links-allowed"
+  },
+  {
+   "title": "Cognite reports $1 billion in verified AI value for industrial customers",
+   "summary": "Industrial AI company Cognite reports $1 billion in verified AI value for its customers. About 36% of the value verified to date comes from customers using AI and automated workflows to prevent costly asset shutdowns. Customers also use the tools to get operations running again when the unexpected happens and to lower operating costs across complex industrial operations.",
+   "why_builders": "Cognite leads with value verified by customers rather than feature claims. If you sell AI to Indian manufacturers or energy firms, collect customer-confirmed savings, especially downtime avoided, because that is what industrial buyers will weigh against your pitch.",
+   "source_name": "ET Tech",
+   "source_url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/cognite-reports-1-billion-in-verified-ai-value-confirming-impact-of-industrial-ai-solutions/articleshow/135266756.cms",
+   "industry": "ai-ml",
+   "slug": "cognite-reports-1-billion-in-verified-ai-value-for-industrial-customers"
+  },
+  {
+   "title": "Let's Game Now raises Rs 30 crore led by Anand Mahindra and Bestvantage",
+   "summary": "Let's Game Now, an Indian esports and gaming tournament platform, has raised Rs 30 crore in a round co-led by Anand Mahindra and Bestvantage Investments, with a UAE-based family office participating. The fresh funds will accelerate development of the Indian Super Gaming League. Founded in 2018 by Santanu Basu, the company claims reach of over 50 million and a presence in 18 countries.",
+   "why_builders": "The company's pitch rests on campus reach and brand-connected events rather than games alone. Esports and gaming founders in India can learn from this by building grassroots distribution through colleges and giving brands a clear way to reach gamers, since that is what this round backs.",
+   "source_name": "Entrackr",
+   "source_url": "https://entrackr.com/snippets/lets-game-now-raises-rs-30-cr-led-by-anand-mahindra-and-bestvantage-investments-12761408",
+   "industry": "gaming",
+   "slug": "lets-game-now-raises-rs-30-crore-led-by-anand-mahindra-and-bestvantage"
+  },
+  {
+   "title": "A story with no page yet",
+   "summary": "x",
+   "source_name": "S",
+   "source_url": "https://example.com/a",
+   "industry": "saas"
+  }
+ ]
+}
